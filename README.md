@@ -71,7 +71,7 @@ All commands are available via `just`:
 just install           # install rmapi binary
 just check             # verify rmapi is installed and authenticated
 
-just backup            # full backup → ../260517_remarkable_data_backup/
+just backup            # full backup → ../../other/remarkable/260517_remarkable_data_backup/
 just verify            # verify most recent backup
 
 just recent            # list files modified in last 7 days
@@ -111,7 +111,7 @@ For highest-quality handwriting PDF: go to [my.remarkable.com](https://my.remark
 
 ## Backup data location
 
-Backed-up data lives **outside this repo** at `../260517_remarkable_data_backup/` by default.
+Backed-up data lives **outside this repo** at `../../other/remarkable/260517_remarkable_data_backup/` by default.
 Set `RM_BACKUP_DIR` to override:
 
 ```bash

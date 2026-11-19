@@ -1,6 +1,6 @@
 # reMarkable Cloud Backup
 # Backed-up data lives outside this repo (sibling directory by default)
-data_dir := env_var_or_default("RM_BACKUP_DIR", "../260517_remarkable_data_backup")
+data_dir := env_var_or_default("RM_BACKUP_DIR", "../../other/remarkable/260517_remarkable_data_backup")
 
 # Install rmapi binary to ~/.local/bin
 install:
